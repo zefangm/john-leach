@@ -5,7 +5,7 @@
 GitHub Pages serves the root of main. The landing page is index.html with assets/home.css. Each article is a standalone HTML document with its own notes.
 
 - Biography — `biography/index.html` (notes 1–44)
-- School by the Hour — `school-by-the-hour/index.html` (notes 45–57)
+- Learning Mathematics in Colonial Boston — `school-by-the-hour/index.html` (notes 45–57)
 - John Leach’s Associates — `associates/index.html` (notes 58–67)
 - Walking Leach’s Boston — `walks/index.html` (notes 68–83)
 - Reflections on the Research — `reflection/index.html` (notes 84–86)
