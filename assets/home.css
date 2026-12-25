@@ -20,7 +20,9 @@ h1,h2,h3,p,ul,figure{margin:0;font-weight:400}
 h1{font-size:clamp(3.2rem,5.45vw,5.25rem);letter-spacing:-.05em;line-height:1.02;margin:22px 0}
 h1 i{color:var(--rust)}
 .cover p{font-size:clamp(1.18rem,1.53vw,1.5rem);line-height:1.38}
-.read{width:fit-content;font:600 .99rem var(--sans);text-decoration:none;gap:15px;margin-top:29px;padding-bottom:5px;border-bottom:1px solid}
+.read{width:fit-content;max-width:100%;font:600 1.03rem/1.35 var(--sans);text-decoration:none;gap:18px;margin-top:29px;padding:13px 22px;background:var(--rust);color:#fff;border-radius:4px}
+.read:hover,.read:focus-visible{background:#6a2a1b}
+.read:focus-visible{outline-color:var(--ink)}
 .read span,h3 span{font:1.4rem Georgia;transition:transform .2s}
 .read:hover span,li a:hover span{transform:translateX(4px)}
 figure{position:absolute;inset:0 0 0 40%;z-index:-1}
@@ -56,7 +58,7 @@ nav{gap:18px;font-size:.875rem}
 h1{font-size:clamp(2.42rem,10vw,3.9rem);margin:16px 0}
 .years{font-size:.68rem;letter-spacing:.1em;gap:9px}
 .years span{width:23px}
-.read{margin-top:20px;font-size:.93rem}
+.read{margin:20px 0 12px;font-size:1rem;padding:12px 19px}
 figure{position:relative;inset:auto;height:clamp(170px,50vw,285px);overflow:hidden;z-index:auto}
 figure img{mask-image:linear-gradient(transparent,#000 23%);object-position:54% 34%}
 figcaption{bottom:7px;font-size:.7rem;padding:3px 7px}
